@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05080e">
+  <meta name="description" content="ООО РЕШЕНИЕ ПРОБЛЕМ — ваш надёжный партнёр">
+  <title>ООО РЕШЕНИЕ ПРОБЛЕМ</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 12px;
+      background: #05080e;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: clamp(22px, 5vw, 36px);
+      margin: 12px 0;
+      color: #168cff;
+      text-shadow: 0 0 18px #006aff;
+    }
+
+    .subtitle {
+      color: #c7d7ed;
+      margin-bottom: 22px;
+    }
+
+    .menu-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+      box-shadow: 0 0 25px rgba(0, 110, 255, 0.3);
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 58px;
+      padding: 14px 10px;
+      border: 1px solid #168cff;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #111b2b, #05080e);
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: bold;
+      box-shadow: 0 0 10px rgba(0, 110, 255, 0.2);
+    }
+
+    .button:active {
+      background: #10366a;
+    }
+
+    footer {
+      margin: 28px 0 10px;
+      color: #8998ad;
+      font-size: 13px;
+    }
+
+    @media (max-width: 380px) {
+      .buttons {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <h1>ООО «РЕШЕНИЕ ПРОБЛЕМ»</h1>
+    <p class="subtitle">Ваш надёжный партнёр</p>
+
+    <!-- Фото меню: положи menu.jpg рядом с index.html -->
+    <img
+      class="menu-image"
+      src="menu.jpg"
+      alt="Меню ООО РЕШЕНИЕ ПРОБЛЕМ"
+    >
+
+    <section class="buttons">
+      <a class="button" href="#services">📋 Наши услуги</a>
+      <a class="button" href="https://t.me/AndSkyBot">📝 Оставить заявку</a>
+      <a class="button" href="#status">📦 Статус заявки</a>
+      <a class="button" href="#price">💰 Узнать стоимость</a>
+      <a class="button" href="#about">🏢 О компании</a>
+      <a class="button" href="https://t.me/AndSkyBot">💬 Связаться с нами</a>
+      <a class="button" href="#faq">❓ Частые вопросы</a>
+    </section>
+
+    <section id="services">
+      <h2>Наши услуги</h2>
+      <p>Свяжитесь с нами, чтобы узнать подробности.</p>
+    </section>
+
+    <section id="status">
+      <h2>Статус заявки</h2>
+      <p>Уточните статус своей заявки через нашего бота.</p>
+    </section>
+
+    <section id="price">
+      <h2>Стоимость</h2>
+      <p>Запросите индивидуальный расчёт стоимости.</p>
+    </section>
+
+    <section id="about">
+      <h2>О компании</h2>
+      <p>ООО «РЕШЕНИЕ ПРОБЛЕМ» — ваш надёжный партнёр.</p>
+    </section>
+
+    <section id="faq">
+      <h2>Частые вопросы</h2>
+      <p>Остались вопросы? Напишите нам в Telegram.</p>
+    </section>
+
+    <footer>
+      © ООО «РЕШЕНИЕ ПРОБЛЕМ»
+      <br>
+      Все права защищены
+    </footer>
+  </main>
+</body>
+</html>
